@@ -1,0 +1,1 @@
+Do not commit the raw Bank Marketing CSV to Git. Download it through the script or place a licensed local copy here. The expected local filename in the example is bank-full.csv and it must contain the target column y. Dataset source: https://archive.ics.uci.edu/dataset/222/bank+marketing
